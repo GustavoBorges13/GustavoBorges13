@@ -43,7 +43,7 @@ Beyond academia, I am an active **Open Source contributor**. I frequently engage
   <a href="https://www.linkedin.com/in/gustavo-borgez" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://gustavos.cloud" target="_blank">
+  <a href="https://gustavos.xyz" target="_blank">
     <img src="https://img.shields.io/badge/Website-542917?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
   <a href="mailto:ggustavo.borges13@gmail.com">
